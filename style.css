@@ -46,6 +46,23 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible 
   outline-offset:3px
 }
 
+.skip-link {
+  position:absolute;
+  top:12px;
+  left:12px;
+  z-index:100;
+  padding:10px 14px;
+  border-radius:8px;
+  background:var(--mint);
+  color:#07110f;
+  font-weight:800;
+  transform:translateY(-160%);
+}
+
+.skip-link:focus {
+  transform:translateY(0);
+}
+
 .container {
   width:min(var(--max),calc(100% - 44px));
   margin-inline:auto
